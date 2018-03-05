@@ -1,0 +1,6 @@
+pandas==0.22.0
+numpy==1.14.0
+scikit-learn==0.19.1
+xgboost==0.71
+matplotlib==2.1.2
+seaborn==0.8.1
