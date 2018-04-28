@@ -42,3 +42,4 @@ download the boston listings.csv from Inside Airbnb and put it in `data/`.
 - feature engineering matters way more than model selection. adding neighborhood price percentiles and "superhost x room type" interactions improved R² by 0.08
 - airbnb pricing is honestly pretty efficient — hard to find listings that are obviously mispriced once you control for location and room type
 - text features from listing descriptions didn't help as much as i expected. turns out "cozy" doesn't mean cheap
+
